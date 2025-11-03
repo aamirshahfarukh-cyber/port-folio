@@ -1,0 +1,230 @@
+:root {
+    --background-color: #780000;
+    --primary-color: #003049;
+    --secondary-color: #669BBC;
+    --text-color: #242424;
+    --accent-color: #FDF0D5;
+    --gray-color: #b9b9b9;
+}
+
+* {
+    font-family: "Montserrat", sans-serif;
+    color: var(--primary-color);
+    margin-top: 10px;
+}
+
+.header-navbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    margin: 0 20px;
+    box-shadow: 0 8px 30px rgb(0,0,0,0.12);
+}
+
+
+ul, li {
+    list-style-type: none;
+}
+
+.header-navbar-right ul {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: all 0.5s ease;
+}
+
+.header-navbar-right .hamburger {
+    display: none;
+}
+
+.header-navbar-right ul li {
+    cursor: pointer;
+    color: var(--primary-color);
+    transition: all 0.5s ease;
+}
+
+.header-navbar-right ul li:hover {
+    color: var(--secondary-color);
+    scale: 0.9;
+}
+
+/* Hero Section */
+
+.hero-section {
+    width:auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    padding: 0 20px
+}
+.hero-left {
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: start;
+    justify-content: center;
+}
+
+.hero-left h1 {
+    font-size: 72px;
+    color: var(--primary-color);
+    margin: 0;
+}
+
+.hero-left span {
+    font-weight: bolder;
+    color: var(--secondary-color);
+    transition: color 0.3s ease;
+}
+
+.hero-left span:hover {
+    color: var(--background-color);
+}
+
+.hero-left p {
+    width: 80%;
+}
+
+.hero-right {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-right-image img {
+    width: 800px;
+    height: auto;
+}
+
+.checkbox-menu-items {
+    display: none;
+}
+#checkbox-menu {
+    display: none;
+}
+
+@media (max-width: 768px)
+{
+    .header-navbar-right ul {
+        display: block;
+        position: absolute;
+        top: 100px;
+        left: 0;
+        width: 100%;
+        background-color: var(--accent-color);
+        margin: 0 20px;
+        padding: 0;
+        overflow: hidden;
+        text-align: center;
+    }
+    #checkbox-menu:checked + .checkbox-menu-items + .header-navbar-right ul {
+        max-height: 300px;
+    }
+    .checkbox-menu-items {
+        display: flex;
+    }
+    .header-navbar-right .hamburger {
+        display: block;
+    }
+    .hero-left  {
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+    .hero-left h1 {
+        width: 80%;
+        font-size: 56px;
+        line-height: 0.9;
+    }
+    .hero-left p {
+        margin: 30px 0;
+    }
+
+    .hero-right-image img {
+        width: 300px;
+    }
+}
+.b{
+    height: 700px;
+    width: 1200px;
+    background-color: rgba(146, 200, 19, 0.663) ;
+    border-radius: 20px;
+    justify-content: center;
+    
+   margin: 400px;
+   margin-top: 200px;
+   margin-left: 350px;
+    
+    
+}
+.c{
+    padding-top: 30px;
+ 
+    color: green;
+    text-align: center;    
+    
+}
+.g{
+    padding-top:40px ;
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: bold;
+
+}
+.f{
+    justify-content: center;
+    display: flex;
+    text-align: center;
+    padding: 20px;
+}
+.k{
+    height: 300px;
+    width: 200px;
+    background-color: #fffcfa;
+    padding-left: 50px;
+    border-radius: 30px;
+    margin-left: 30px;
+    margin-top: 60PX;
+    
+}
+.l{
+   
+    height: 300px;
+    width: 200px;
+    background-color: #faf9f6;
+    border-radius: 30px;
+    margin-left: 250px;
+    
+    margin-top: 60px;
+   
+   
+}
+.m{
+   
+    height: 300px;
+    width: 200px;
+    background-color: #fffefb;
+    border-radius: 30px;
+    margin-left: 300px;
+    
+   
+}
+.n{
+   
+    height: 300px;
+    width: 200px;
+    background-color: #fffefb;
+    border-radius: 30px;
+    margin-left: 300px;
+    
+   
+}
+
+
