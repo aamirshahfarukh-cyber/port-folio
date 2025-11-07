@@ -23,5 +23,16 @@
     } else if(marks >=0){
         alert("you are fail");
     }
+// example 4: loop example
+for (let i = 1; i <= 10; i++) {  
+    console.log("Count:" ,   i);
+}
+// example 5: do while loop
+let count=1;
 
+while(count <=3){
+    console.log(count);count++;
     
+}
+function greet() {console.log('Hello!');}
+greet();
