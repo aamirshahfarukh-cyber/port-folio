@@ -34,5 +34,9 @@ while(count <=3){
     console.log(count);count++;
     
 }
-function greet() {console.log('Hello!');}
-greet();
+
+
+
+// arrow function 
+const greet= (name) => `hello ,${name}`;
+console.log(greet("Jawad ahmed "));
